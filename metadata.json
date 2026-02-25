@@ -1,0 +1,7 @@
+{
+  "name": "MapML - Industrial Emission & ML Intelligence",
+  "description": "A global industrial emission tracking platform using Gaussian plume models, real-time sensor simulation, and ML-driven time series analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

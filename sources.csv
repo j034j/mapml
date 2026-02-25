@@ -1,0 +1,205 @@
+id,name,lat,lon,country,type,pollutants,rate_peak,rate_normal,height
+1,Norilsk Nickel Smelter,69.3558,88.1895,Russia,smelter,"SO2,PM25,CO2",850,320,180
+2,Rautaruukki Steel Mill,64.7305,25.3704,Finland,steel_mill,"SO2,NO2,PM25,CO2",210,90,120
+3,Freeport McMoRan Copper Mine,-4.0833,137.1167,Indonesia,open_pit_mine,"SO2,PM25,CH4",310,140,60
+4,Hambach Open Cast Coal Mine,51.0167,6.5833,Germany,coal_mine,"PM25,CO,CH4,CO2",120,55,20
+5,Port Talbot Steel Works,51.5831,-3.7959,UK,steel_mill,"SO2,NO2,PM25,CO2",185,75,140
+6,Jubail Industrial City Refinery,27.0174,49.6583,Saudi Arabia,refinery,"SO2,NO2,CO,CH4,CO2",420,180,95
+7,Belchatow Power Station,51.2701,19.3305,Poland,coal_power_plant,"SO2,NO2,PM25,CO2",690,290,260
+8,Duisburg Steel Complex,51.4344,6.7623,Germany,steel_mill,"SO2,NO2,PM25,CO2",450,200,150
+9,Silesian Coal Basin,50.2649,19.0238,Poland,coal_mine,"PM25,CO,CH4",300,120,30
+10,Fos-sur-Mer Refinery,43.4355,4.9455,France,refinery,"SO2,NO2,CO,CH4,CO2",320,140,100
+11,Turceni Power Station,44.6711,23.4053,Romania,coal_power_plant,"SO2,NO2,PM25,CO2",500,220,280
+12,Maritsa Iztok Complex,42.2533,25.9167,Bulgaria,coal_power_plant,"SO2,NO2,PM25,CO2",550,250,325
+13,Kozani Lignite Mine,40.3008,21.7889,Greece,coal_mine,"PM25,CO,CH4",180,80,25
+14,Tyneside Industrial Zone,54.9783,-1.6178,UK,chemical_plant,"NO2,CO",150,60,80
+15,Antwerp Petrochemical Hub,51.2194,4.4025,Belgium,chemical_plant,"SO2,NO2,CO",400,180,110
+16,Rotterdam Europoort,51.9483,4.1258,Netherlands,refinery,"SO2,NO2,CO",450,200,120
+17,Gelsenkirchen Refinery,51.5177,7.0857,Germany,refinery,"SO2,NO2,CO",280,120,95
+18,Ostrava Steelworks,49.8209,18.2625,Czech Republic,steel_mill,"SO2,NO2,PM25",380,160,130
+19,Kosice Steel Plant,48.7164,21.2611,Slovakia,steel_mill,"SO2,NO2,PM25",350,150,140
+20,Galati Steel Works,45.4353,28.0319,Romania,steel_mill,"SO2,NO2,PM25",310,130,120
+21,Kryvyi Rih Iron Ore,47.9105,33.3918,Ukraine,open_pit_mine,"PM25,SO2",420,190,40
+22,Donbas Coal Region,48.0159,37.8028,Ukraine,coal_mine,"PM25,CO",500,210,35
+23,Plzen Industrial Park,49.7384,13.3736,Czech Republic,chemical_plant,"NO2,CO",120,50,70
+24,Linz Steel Plant,48.3069,14.2858,Austria,steel_mill,"SO2,NO2,PM25",260,110,110
+25,Taranto Steel Plant,40.4736,17.2431,Italy,steel_mill,"SO2,NO2,PM25",480,210,160
+26,Bilbao Industrial Port,43.2630,-2.9350,Spain,refinery,"SO2,NO2,CO",220,95,90
+27,Sines Refinery,37.9560,-8.8600,Portugal,refinery,"SO2,NO2,CO",190,80,85
+28,Lulea Steel Mill,65.5848,22.1567,Sweden,steel_mill,"SO2,NO2,PM25",150,65,100
+29,Mo i Rana Industrial Park,66.3128,14.1428,Norway,smelter,"SO2,PM25",130,55,90
+30,Narva Power Plants,59.3792,28.1792,Estonia,coal_power_plant,"SO2,NO2,PM25",240,105,250
+31,Elefsina Refinery,38.0419,23.5414,Greece,refinery,"SO2,NO2,CO",210,90,80
+32,Ploiesti Oil Region,44.9333,26.0333,Romania,refinery,"SO2,NO2,CO",250,110,75
+33,Burgas Refinery,42.5033,27.4678,Bulgaria,refinery,"SO2,NO2,CO",230,100,85
+34,Zenica Steel Mill,44.2017,17.9039,Bosnia,steel_mill,"SO2,NO2,PM25",280,120,115
+35,Smederevo Steel Mill,44.6633,20.9289,Serbia,steel_mill,"SO2,NO2,PM25",260,110,110
+36,Skopje Steel Works,42.0000,21.4333,Macedonia,steel_mill,"SO2,NO2,PM25",140,60,95
+37,Miskolc Industrial Zone,48.1000,20.7833,Hungary,chemical_plant,"NO2,CO",110,45,70
+38,Katowice Smelter,50.2649,19.0238,Poland,smelter,"SO2,PM25",190,85,120
+39,Chemnitz Manufacturing,50.8333,12.9167,Germany,chemical_plant,"NO2,CO",90,40,65
+40,Lyon Chemical Valley,45.7640,4.8357,France,chemical_plant,"SO2,NO2,CO",310,135,100
+41,Milan Industrial Belt,45.4642,9.1900,Italy,chemical_plant,"NO2,CO",200,85,80
+42,Barcelona Port Industry,41.3851,2.1734,Spain,chemical_plant,"SO2,NO2,CO",180,75,85
+43,Gdansk Refinery,54.3520,18.6466,Poland,refinery,"SO2,NO2,CO",220,95,90
+44,Leipzig Energy Hub,51.3397,12.3731,Germany,coal_power_plant,"SO2,NO2,PM25",340,150,210
+45,Bratislava Refinery,48.1486,17.1077,Slovakia,refinery,"SO2,NO2,CO",170,75,80
+46,Prague Industrial East,50.0755,14.4378,Czech Republic,chemical_plant,"NO2,CO",100,42,60
+47,Warsaw Industrial North,52.2297,21.0122,Poland,chemical_plant,"NO2,CO",130,55,75
+48,Budapest Csepel Island,47.4979,19.0402,Hungary,refinery,"SO2,NO2,CO",160,70,85
+49,Bucharest Industrial South,44.4268,26.1025,Romania,chemical_plant,"NO2,CO",140,60,70
+50,Sofia Industrial Zone,42.6977,23.3219,Bulgaria,chemical_plant,"NO2,CO",110,48,65
+51,Belgrade Pancevo Hub,44.8125,20.4612,Serbia,refinery,"SO2,NO2,CO",200,85,90
+52,Zagreb Industrial East,45.8150,15.9819,Croatia,chemical_plant,"NO2,CO",95,40,60
+53,Ljubljana Industrial Zone,46.0569,14.5058,Slovenia,chemical_plant,"NO2,CO",70,30,55
+54,Vienna Schwechat Hub,48.2082,16.3738,Austria,refinery,"SO2,NO2,CO",210,90,95
+55,Munich Industrial North,48.1351,11.5820,Germany,chemical_plant,"NO2,CO",110,45,70
+56,Stuttgart Manufacturing,48.7758,9.1829,Germany,chemical_plant,"NO2,CO",130,55,75
+57,Frankfurt Höchst Park,50.1109,8.6821,Germany,chemical_plant,"SO2,NO2,CO",350,155,110
+58,Cologne Industrial Belt,50.9375,6.9603,Germany,chemical_plant,"SO2,NO2,CO",320,140,105
+60,Bremen Steel Works,53.0793,8.8017,Germany,steel_mill,"SO2,NO2,PM25",240,105,120
+61,Rostock Port Industry,54.0924,12.0991,Germany,chemical_plant,"NO2,CO",90,38,70
+62,Szczecin Industrial Port,53.4285,14.5528,Poland,chemical_plant,"NO2,CO",100,42,75
+63,Gdynia Port Industry,54.5189,18.5305,Poland,refinery,"SO2,NO2,CO",150,65,85
+64,Klaipeda Industrial Port,55.7033,21.1443,Lithuania,refinery,"SO2,NO2,CO",120,52,80
+65,Riga Industrial Zone,56.9496,24.1052,Latvia,chemical_plant,"NO2,CO",85,36,65
+66,Tallinn Industrial Zone,59.4370,24.7536,Estonia,chemical_plant,"NO2,CO",75,32,60
+67,Helsinki Industrial East,60.1699,24.9384,Finland,chemical_plant,"NO2,CO",90,38,70
+68,Stockholm Industrial South,59.3293,18.0686,Sweden,chemical_plant,"NO2,CO",80,34,65
+69,Oslo Industrial Zone,59.9139,10.7522,Norway,chemical_plant,"NO2,CO",70,30,60
+70,Copenhagen Port Industry,55.6761,12.5683,Denmark,chemical_plant,"NO2,CO",85,36,65
+71,Dublin Industrial West,53.3498,-6.2603,Ireland,chemical_plant,"NO2,CO",90,38,70
+72,Belfast Industrial Port,54.5973,-5.9301,UK,chemical_plant,"NO2,CO",80,34,65
+73,Glasgow Industrial Belt,55.8642,-4.2518,UK,chemical_plant,"NO2,CO",110,48,75
+74,Manchester Industrial Hub,53.4808,-2.2426,UK,chemical_plant,"NO2,CO",140,60,80
+75,Birmingham Manufacturing,52.4862,-1.8904,UK,chemical_plant,"NO2,CO",150,65,85
+76,London Industrial East,51.5074,0.1278,UK,chemical_plant,"NO2,CO",180,78,90
+77,Paris Industrial North,48.8566,2.3522,France,chemical_plant,"NO2,CO",200,85,95
+78,Marseille Port Industry,43.2965,5.3698,France,refinery,"SO2,NO2,CO",260,115,100
+79,Lille Industrial Zone,50.6292,3.0573,France,chemical_plant,"NO2,CO",120,52,75
+80,Strasbourg Industrial Hub,48.5734,7.7521,France,chemical_plant,"NO2,CO",110,48,70
+81,Bordeaux Port Industry,44.8378,-0.5792,France,chemical_plant,"NO2,CO",95,40,65
+82,Nantes Industrial Zone,47.2184,-1.5536,France,chemical_plant,"NO2,CO",90,38,60
+83,Toulouse Manufacturing,43.6047,1.4442,France,chemical_plant,"NO2,CO",100,42,70
+84,Nice Industrial Zone,43.7102,7.2620,France,chemical_plant,"NO2,CO",70,30,55
+85,Geneva Industrial Zone,46.2044,6.1432,Switzerland,chemical_plant,"NO2,CO",60,25,50
+86,Zurich Industrial North,47.3769,8.5417,Switzerland,chemical_plant,"NO2,CO",80,34,60
+87,Basel Chemical Hub,47.5596,7.5886,Switzerland,chemical_plant,"SO2,NO2,CO",380,165,115
+88,Turin Industrial Belt,45.0703,7.6869,Italy,chemical_plant,"NO2,CO",160,70,85
+89,Genoa Port Industry,44.4056,8.9463,Italy,refinery,"SO2,NO2,CO",210,90,90
+90,Florence Industrial Zone,43.7696,11.2558,Italy,chemical_plant,"NO2,CO",90,38,65
+91,Rome Industrial South,41.9028,12.4964,Italy,chemical_plant,"NO2,CO",120,52,75
+92,Naples Industrial Zone,40.8518,14.2681,Italy,chemical_plant,"NO2,CO",140,60,80
+93,Palermo Industrial Port,38.1157,13.3615,Italy,chemical_plant,"NO2,CO",85,36,65
+94,Catania Industrial Zone,37.5079,15.0830,Italy,chemical_plant,"NO2,CO",80,34,60
+95,Venice Marghera Hub,45.4408,12.3155,Italy,chemical_plant,"SO2,NO2,CO",280,120,100
+96,Trieste Industrial Port,45.6495,13.7768,Italy,steel_mill,"SO2,NO2,PM25",180,78,110
+97,Verona Industrial Zone,45.4384,10.9916,Italy,chemical_plant,"NO2,CO",95,40,65
+98,Bologna Industrial Hub,44.4949,11.3426,Italy,chemical_plant,"NO2,CO",110,48,70
+99,Padua Industrial Zone,45.4064,11.8768,Italy,chemical_plant,"NO2,CO",90,38,60
+100,Bari Industrial Port,41.1171,16.8719,Italy,chemical_plant,"NO2,CO",85,36,65
+101,Lisbon Industrial South,38.7223,-9.1393,Portugal,chemical_plant,"NO2,CO",130,55,75
+102,Porto Industrial Zone,41.1579,-8.6291,Portugal,chemical_plant,"NO2,CO",110,48,70
+103,Madrid Industrial South,40.4168,-3.7038,Spain,chemical_plant,"NO2,CO",180,78,85
+104,Valencia Industrial Port,39.4699,-0.3763,Spain,chemical_plant,"NO2,CO",140,60,80
+105,Seville Industrial Zone,37.3891,-5.9845,Spain,chemical_plant,"NO2,CO",110,48,70
+106,Zaragoza Industrial Hub,41.6488,-0.8891,Spain,chemical_plant,"NO2,CO",100,42,65
+107,Malaga Industrial Zone,36.7213,-4.4214,Spain,chemical_plant,"NO2,CO",85,36,60
+108,Murcia Industrial Zone,37.9922,-1.1307,Spain,chemical_plant,"NO2,CO",80,34,55
+109,Palma Industrial Port,39.5696,2.6502,Spain,chemical_plant,"NO2,CO",60,25,50
+110,Las Palmas Port Industry,28.1235,-15.4363,Spain,chemical_plant,"NO2,CO",70,30,55
+111,Athens Industrial West,37.9838,23.7275,Greece,chemical_plant,"NO2,CO",160,70,80
+112,Thessaloniki Industrial Hub,40.6401,22.9444,Greece,chemical_plant,"NO2,CO",130,55,75
+113,Patras Industrial Zone,38.2466,21.7346,Greece,chemical_plant,"NO2,CO",80,34,60
+114,Heraklion Industrial Port,35.3387,25.1442,Greece,chemical_plant,"NO2,CO",70,30,55
+115,Istanbul Industrial West,41.0082,28.9784,Turkey,chemical_plant,"NO2,CO",350,155,100
+116,Ankara Industrial Hub,39.9334,32.8597,Turkey,chemical_plant,"NO2,CO",220,95,85
+117,Izmir Industrial Port,38.4237,27.1428,Turkey,refinery,"SO2,NO2,CO",280,120,95
+118,Bursa Manufacturing,40.1885,29.0610,Turkey,chemical_plant,"NO2,CO",180,78,80
+119,Adana Industrial Zone,37.0000,35.3213,Turkey,chemical_plant,"NO2,CO",160,70,75
+120,Gaziantep Industrial Hub,37.0662,37.3833,Turkey,chemical_plant,"NO2,CO",140,60,70
+121,Konya Industrial Zone,37.8714,32.4846,Turkey,chemical_plant,"NO2,CO",110,48,65
+122,Antalya Industrial Port,36.8841,30.7056,Turkey,chemical_plant,"NO2,CO",90,38,60
+123,Kayseri Industrial Zone,38.7205,35.4826,Turkey,chemical_plant,"NO2,CO",100,42,65
+124,Mersin Industrial Port,36.8121,34.6415,Turkey,refinery,"SO2,NO2,CO",150,65,85
+125,Eskisehir Manufacturing,39.7767,30.5206,Turkey,chemical_plant,"NO2,CO",95,40,60
+126,Diyarbakir Industrial Zone,37.9144,40.2110,Turkey,chemical_plant,"NO2,CO",85,36,55
+127,Samsun Industrial Port,41.2867,36.33,Turkey,chemical_plant,"NO2,CO",90,38,60
+128,Denizli Industrial Zone,37.7765,29.0864,Turkey,chemical_plant,"NO2,CO",80,34,55
+129,Sanliurfa Industrial Hub,37.1591,38.7969,Turkey,chemical_plant,"NO2,CO",75,32,50
+130,Malatya Industrial Zone,38.3552,38.3095,Turkey,chemical_plant,"NO2,CO",70,30,50
+131,Kahramanmaras Industrial Hub,37.5753,36.9228,Turkey,chemical_plant,"NO2,CO",65,28,50
+132,Erzurum Industrial Zone,39.9043,41.2679,Turkey,chemical_plant,"NO2,CO",60,25,50
+133,Van Industrial Zone,38.4891,43.4011,Turkey,chemical_plant,"NO2,CO",55,22,45
+134,Batman Oil Region,37.8812,41.1293,Turkey,refinery,"SO2,NO2,CO",120,52,70
+135,Elazig Industrial Zone,38.681,39.2264,Turkey,chemical_plant,"NO2,CO",70,30,55
+136,Sivas Industrial Zone,39.7483,37.015,Turkey,chemical_plant,"NO2,CO",65,28,50
+137,Tokat Industrial Zone,40.3167,36.55,Turkey,chemical_plant,"NO2,CO",55,22,45
+138,Aydin Industrial Zone,37.8444,27.8442,Turkey,chemical_plant,"NO2,CO",60,25,50
+139,Manisa Manufacturing,38.6191,27.4289,Turkey,chemical_plant,"NO2,CO",110,48,65
+140,Balikesir Industrial Zone,39.6484,27.8826,Turkey,chemical_plant,"NO2,CO",85,36,60
+141,Canakkale Industrial Port,40.1553,26.4142,Turkey,chemical_plant,"NO2,CO",75,32,55
+142,Tekirdag Industrial Zone,40.9781,27.511,Turkey,chemical_plant,"NO2,CO",100,42,65
+143,Edirne Industrial Zone,41.6772,26.5557,Turkey,chemical_plant,"NO2,CO",60,25,50
+144,Kirklareli Industrial Zone,41.7333,27.2167,Turkey,chemical_plant,"NO2,CO",55,22,45
+145,Kocaeli Industrial Hub,40.8533,29.8815,Turkey,chemical_plant,"SO2,NO2,CO",320,140,105
+146,Sakarya Industrial Zone,40.7731,30.3948,Turkey,chemical_plant,"NO2,CO",130,55,75
+147,Yalova Industrial Port,40.655,29.27,Turkey,chemical_plant,"NO2,CO",80,34,60
+148,Bolu Industrial Zone,40.735,31.6078,Turkey,chemical_plant,"NO2,CO",70,30,55
+149,Duzce Industrial Zone,40.8438,31.1565,Turkey,chemical_plant,"NO2,CO",75,32,55
+150,Zonguldak Coal Region,41.4506,31.7908,Turkey,coal_mine,"PM25,CO",180,78,30
+151,Karabuk Steel Mill,41.2,32.62,Turkey,steel_mill,"SO2,NO2,PM25",220,95,110
+152,Bartin Industrial Port,41.6358,32.3375,Turkey,chemical_plant,"NO2,CO",60,25,50
+153,Kastamonu Industrial Zone,41.3767,33.7765,Turkey,chemical_plant,"NO2,CO",55,22,45
+154,Sinop Industrial Port,42.0267,35.1511,Turkey,chemical_plant,"NO2,CO",50,20,45
+155,Corum Industrial Zone,40.5506,34.9556,Turkey,chemical_plant,"NO2,CO",65,28,50
+156,Amasya Industrial Zone,40.6533,35.8331,Turkey,chemical_plant,"NO2,CO",55,22,45
+157,Ordu Industrial Port,40.9839,37.8797,Turkey,chemical_plant,"NO2,CO",70,30,55
+158,Giresun Industrial Port,40.9128,38.3895,Turkey,chemical_plant,"NO2,CO",60,25,50
+159,Trabzon Industrial Port,41.0027,39.7168,Turkey,chemical_plant,"NO2,CO",85,36,60
+160,Rize Industrial Port,41.0201,40.5234,Turkey,chemical_plant,"NO2,CO",65,28,50
+161,Artvin Industrial Zone,41.1833,41.8167,Turkey,chemical_plant,"NO2,CO",50,20,45
+162,Ardahan Industrial Zone,41.1167,42.7,Turkey,chemical_plant,"NO2,CO",45,18,40
+163,Kars Industrial Zone,40.6019,43.095,Turkey,chemical_plant,"NO2,CO",50,20,45
+164,Igdir Industrial Zone,39.92,44.045,Turkey,chemical_plant,"NO2,CO",45,18,40
+165,Agri Industrial Zone,39.7191,43.0503,Turkey,chemical_plant,"NO2,CO",50,20,45
+166,Mus Industrial Zone,38.7333,41.4833,Turkey,chemical_plant,"NO2,CO",45,18,40
+167,Bingol Industrial Zone,38.8847,40.4939,Turkey,chemical_plant,"NO2,CO",50,20,45
+168,Tunceli Industrial Zone,39.1083,39.5472,Turkey,chemical_plant,"NO2,CO",40,15,40
+169,Erzincan Industrial Zone,39.75,39.5,Turkey,chemical_plant,"NO2,CO",55,22,45
+170,Bayburt Industrial Zone,40.2556,40.225,Turkey,chemical_plant,"NO2,CO",40,15,40
+171,Gumushane Industrial Zone,40.4608,39.4817,Turkey,chemical_plant,"NO2,CO",45,18,40
+172,Giresun Industrial Zone,40.9128,38.3895,Turkey,chemical_plant,"NO2,CO",55,22,45
+173,Yozgat Industrial Zone,39.8181,34.8147,Turkey,chemical_plant,"NO2,CO",50,20,45
+174,Kirsehir Industrial Zone,39.1458,34.1639,Turkey,chemical_plant,"NO2,CO",55,22,45
+175,Nevsehir Industrial Zone,38.6244,34.7144,Turkey,chemical_plant,"NO2,CO",60,25,50
+176,Nigde Industrial Zone,37.9667,34.6833,Turkey,chemical_plant,"NO2,CO",55,22,45
+177,Aksaray Industrial Zone,38.3686,34.0297,Turkey,chemical_plant,"NO2,CO",70,30,55
+178,Karaman Industrial Zone,37.1811,33.215,Turkey,chemical_plant,"NO2,CO",65,28,50
+179,Isparta Industrial Zone,37.7644,30.5522,Turkey,chemical_plant,"NO2,CO",60,25,50
+180,Burdur Industrial Zone,37.7203,30.2908,Turkey,chemical_plant,"NO2,CO",55,22,45
+181,Afyon Industrial Zone,38.7507,30.5394,Turkey,chemical_plant,"NO2,CO",75,32,55
+182,Usak Industrial Zone,38.6735,29.4058,Turkey,chemical_plant,"NO2,CO",70,30,55
+183,Kutahya Industrial Zone,39.4167,29.9833,Turkey,chemical_plant,"NO2,CO",80,34,60
+184,Bilecik Industrial Zone,40.1419,29.9792,Turkey,chemical_plant,"NO2,CO",65,28,50
+185,Can Industrial Zone,40.0333,27.05,Turkey,chemical_plant,"NO2,CO",60,25,50
+186,Bandirma Industrial Port,40.3522,27.9767,Turkey,chemical_plant,"NO2,CO",95,40,65
+187,Inegol Manufacturing,40.0781,29.5133,Turkey,chemical_plant,"NO2,CO",100,42,65
+188,Gemlik Industrial Port,40.4311,29.1583,Turkey,chemical_plant,"NO2,CO",90,38,60
+189,Gebze Industrial Hub,40.8025,29.4406,Turkey,chemical_plant,"SO2,NO2,CO",300,130,100
+190,Dilovasi Industrial Hub,40.7858,29.5358,Turkey,chemical_plant,"SO2,NO2,CO",280,120,95
+191,Cerkezkoy Industrial Zone,41.2858,28.0014,Turkey,chemical_plant,"NO2,CO",150,65,80
+192,Corlu Industrial Hub,41.1592,27.8,Turkey,chemical_plant,"NO2,CO",140,60,75
+193,Luleburgaz Industrial Zone,41.4033,27.3592,Turkey,chemical_plant,"NO2,CO",110,48,70
+194,Babaeski Industrial Zone,41.4333,27.1,Turkey,chemical_plant,"NO2,CO",60,25,50
+195,Uzunkopru Industrial Zone,41.2667,26.6833,Turkey,chemical_plant,"NO2,CO",55,22,45
+196,Kesand Industrial Zone,40.8575,26.6325,Turkey,chemical_plant,"NO2,CO",50,20,45
+197,Gelibolu Industrial Port,40.41,26.67,Turkey,chemical_plant,"NO2,CO",45,18,40
+198,Eceabat Industrial Port,40.1833,26.3667,Turkey,chemical_plant,"NO2,CO",40,15,40
+199,Gokceada Industrial Port,40.1917,25.9083,Turkey,chemical_plant,"NO2,CO",35,12,35
+200,Bozcaada Industrial Port,39.8333,26.0667,Turkey,chemical_plant,"NO2,CO",30,10,30
+201,Silesian Steel Mill,50.2649,19.0238,Poland,steel_mill,"SO2,NO2,PM25",420,180,140
+202,Ruhr Valley Smelter,51.4556,7.0116,Germany,smelter,"SO2,PM25",350,150,160
+203,Donetsk Steel Works,48.0089,37.8042,Ukraine,steel_mill,"SO2,NO2,PM25",400,170,130
+204,Galati Refinery,45.4353,28.0319,Romania,refinery,"SO2,NO2,CO",280,120,90
+205,Burgas Chemical Plant,42.5033,27.4678,Bulgaria,chemical_plant,"SO2,NO2,CO",220,95,80

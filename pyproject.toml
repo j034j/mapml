@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "mapml-research-lab"
+version = "0.1.0"
+description = "Research environment for industrial emission ML modeling"
+authors = ["MapML Research Team"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pyspark = "^3.5.0"
+pandas = "^2.2.0"
+scikit-learn = "^1.4.0"
+numpy = "^1.26.0"
+matplotlib = "^3.8.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
